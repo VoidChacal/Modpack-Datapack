@@ -1,38 +1,48 @@
 {
-    "pools": [
-      {
-        "rolls": { "min": 1, "max": 2 },
-        "entries": [
-          { "type": "item", "name": "moguns:762x51" },
-          { "type": "item", "name": "moguns:762x39" },
-          { "type": "item", "name": "moguns:762x25" },
-          { "type": "item", "name": "moguns:556x45" },
-          { "type": "item", "name": "moguns:45acp"},
-          { "type": "item", "name": "moguns:9x39"},
-          { "type": "item", "name": "moguns:9x19"},
-          { "type": "item", "name": "moguns:12_gauge"},
-          { "type": "item", "name": "moguns:slug"},
-          { "type": "item", "name": "moguns:3006"},
-          { "type": "item", "name": "firstaid:bandage"},
-          { "type": "item", "name": "firstaid:plaster"},
-          { "type": "item", "name": "firstaid:morphine"},
-          { "type": "item", "name": "tac:m1911"},
-          { "type": "item", "name": "tac:cz75_auto"},
-          { "type": "item", "name": "tac:glock_17"},
-          { "type": "item", "name": "tac:glock_18"},
-          { "type": "item", "name": "tac:m92fs"},
-          { "type": "item", "name": "tac:sti2011"},
-          { "type": "item", "name": "tac:cz75"},
-          { "type": "item", "name": "tac:tec_9"},
-          { "type": "item", "name": "tac:deagle_357"},
-          { "type": "item", "name": "tac:mk23"},
-          { "type": "item", "name": "tac:tti_g34"},
-          { "type": "item", "name": "tac:timeless_50"},
-          { "type": "item", "name": "tac:colt_python"},
-          { "type": "item", "name": "tac:c96"},
-          { "type": "item", "name": "tac:b93r"}
-        ]
-      }
-    ]
-  }
-  
+  "pools": [
+    {
+      "rolls": { "min": 4, "max": 8 },
+      "entries": [
+        { "type": "item", "name": "firstaid:bandage", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "firstaid:plaster", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "firstaid:morphine", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+
+        { "type": "item", "name": "tac:b_magnum", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:46x30", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:round45", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:ae50", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:win_30-30", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:bullet_308", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:nato_556_bullet", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:9mm_round", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:10_gauge_round", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:58x42", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:762x25", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:762x54", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:762x39", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:50bmg", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:lapua338", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:bullet68", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:57x28", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+
+        { "type": "item", "name": "foodexpansion:cooked_bacon", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:bacon_and_egg", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:chocolate_bar", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:cooked_horse_meat", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:carrot_pie", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:cooked_wolf_meat", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:lollipop", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:cooked_llama_meat", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:veggie_stew", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:chocolate_cake", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+
+        { "type": "item", "name": "minecraft:apple", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:bread", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:cooked_porkchop", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:cooked_salmon", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:cooked_beef", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:baked_potato", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]}
+      ]
+    }
+  ]
+}

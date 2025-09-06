@@ -16,14 +16,32 @@
         { "type": "item", "name": "tac:nato_556_bullet", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
         { "type": "item", "name": "tac:9mm_round", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
         { "type": "item", "name": "tac:10_gauge_round", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
-        { "type": "item", "name": "tac:58x45", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "item", "name": "tac:58x42", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
         { "type": "item", "name": "tac:762x25", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
         { "type": "item", "name": "tac:762x54", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
         { "type": "item", "name": "tac:762x39", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
         { "type": "item", "name": "tac:50bmg", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
         { "type": "item", "name": "tac:lapua338", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
         { "type": "item", "name": "tac:bullet68", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
-        { "type": "item", "name": "tac:57x28", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] }
+        { "type": "item", "name": "tac:57x28", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ] },
+
+        { "type": "item", "name": "foodexpansion:cooked_bacon", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:bacon_and_egg", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:chocolate_bar", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:cooked_horse_meat", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:carrot_pie", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:cooked_wolf_meat", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:lollipop", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:cooked_llama_meat", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:veggie_stew", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "foodexpansion:chocolate_cake", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+
+        { "type": "item", "name": "minecraft:apple", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:bread", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:cooked_porkchop", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:cooked_salmon", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:cooked_beef", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]},
+        { "type": "item", "name": "minecraft:baked_potato", "functions": [ { "function": "set_count", "count": { "min": 2, "max": 4 } } ]}
       ]
     }
   ]
