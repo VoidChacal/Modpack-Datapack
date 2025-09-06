@@ -1,0 +1,38 @@
+{
+    "pools": [
+      {
+        "rolls": { "min": 1, "max": 2 },
+        "entries": [
+          { "type": "item", "name": "moguns:762x51" },
+          { "type": "item", "name": "moguns:762x39" },
+          { "type": "item", "name": "moguns:762x25" },
+          { "type": "item", "name": "moguns:556x45" },
+          { "type": "item", "name": "moguns:45acp"},
+          { "type": "item", "name": "moguns:9x39"},
+          { "type": "item", "name": "moguns:9x19"},
+          { "type": "item", "name": "moguns:12_gauge"},
+          { "type": "item", "name": "moguns:slug"},
+          { "type": "item", "name": "moguns:3006"},
+          { "type": "item", "name": "firstaid:bandage"},
+          { "type": "item", "name": "firstaid:plaster"},
+          { "type": "item", "name": "firstaid:morphine"},
+          { "type": "item", "name": "tac:m1911"},
+          { "type": "item", "name": "tac:cz75_auto"},
+          { "type": "item", "name": "tac:glock_17"},
+          { "type": "item", "name": "tac:glock_18"},
+          { "type": "item", "name": "tac:m92fs"},
+          { "type": "item", "name": "tac:sti2011"},
+          { "type": "item", "name": "tac:cz75"},
+          { "type": "item", "name": "tac:tec_9"},
+          { "type": "item", "name": "tac:deagle_357"},
+          { "type": "item", "name": "tac:mk23"},
+          { "type": "item", "name": "tac:tti_g34"},
+          { "type": "item", "name": "tac:timeless_50"},
+          { "type": "item", "name": "tac:colt_python"},
+          { "type": "item", "name": "tac:c96"},
+          { "type": "item", "name": "tac:b93r"}
+        ]
+      }
+    ]
+  }
+  
